@@ -1,0 +1,56 @@
+{
+  "sbom_data": {
+    "sbom_id": "d17443ae-f160-4860-9073-fbbb65b2c27f",
+    "artifact_path": "examples/artifacts/sample_model.pkl",
+    "artifact_hash": "07c91273e2c7c1364d00dba0cc92fab0073ba3c93c3910dfcb13cf425663ea56",
+    "metadata": {
+      "file_info": {
+        "name": "sample_model.pkl",
+        "stem": "sample_model",
+        "suffix": ".pkl",
+        "absolute_path": "/home/harshit-manhas/ai-artifact-supply-chain-trust/examples/artifacts/sample_model.pkl",
+        "size_bytes": 142,
+        "size_human": "142.00 B",
+        "created_time": "2025-10-26T22:40:07.800673+00:00",
+        "modified_time": "2025-10-26T22:40:07.800673+00:00",
+        "accessed_time": "2025-10-26T22:40:07.800735+00:00",
+        "permissions": "0o100664",
+        "owner_uid": 1000,
+        "group_gid": 1000,
+        "mime_type": null
+      },
+      "system_info": {
+        "platform": "Linux-6.14.0-33-generic-x86_64-with-glibc2.39",
+        "system": "Linux",
+        "release": "6.14.0-33-generic",
+        "version": "#33~24.04.1-Ubuntu SMP PREEMPT_DYNAMIC Fri Sep 19 17:02:30 UTC 2",
+        "machine": "x86_64",
+        "processor": "x86_64",
+        "python_version": "3.12.3",
+        "hostname": "Harshit-Control",
+        "username": "harshit-manhas",
+        "extraction_timestamp": "2025-10-26T22:40:07.800846+00:00"
+      },
+      "artifact_metadata": {
+        "artifact_type": "pickle",
+        "content_type": "dict",
+        "content_module": "builtins",
+        "length": 4
+      },
+      "creator": "ai-trust-demo",
+      "purpose": "demonstration",
+      "classification": "public"
+    },
+    "dependencies": [],
+    "created_at": "2025-10-26T22:40:07.800890+00:00"
+  },
+  "signature": "G3K0kwTIDqGwtpqOuhjuAtwBvK99PAKxw2PUudgYd5NvXGSITaZBNA8r9hDbj/hLZvsQdrhLF5JZZYeTpmMoclGrGV4Bh4eys7BaVBsl3mQUePFSxEHwzc7OurTH32MAf9aLpLXHk4ec7g63pTTkBPo9iQDQrAXyiGnsBdDMMgTBpFHp61G2NEg62qZWcCyLqjHex2MZtjpaH756jjte3wGovp5GcqCYD9ThLv76oRb9QMAJkaPKLHoNNOmnqtBmtfsGzFGytVdjgWFUl7N+Jyqqdjudj7BtSPuM22Q5rcxDk0UMYa+Jl20ES1RbZx6Cj9SQ7aN9TQycVkpDzvdiBw==",
+  "public_key_pem": "-----BEGIN PUBLIC KEY-----\nMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAo70hAnME7ns4ldJVhsmP\nrkVI+ka1+dgKXXu2GqiNQGJbjkdUzV4kajNOJ7H6bYy6h6E/kuJq+YSd5iOHn+GD\nFBPQRmNTnaJtycMW3B5n2gS9jzk5lYLP0XhKGd+WWJdvu1g+eU9ZzA+vWIl1rlZI\n2dH6+qOSVwJLOMH5yqVV61O2m7mk1MaddaUWcfSTmFxbepEs5HrEb37mqO/rJnnD\nRmrMLJFe0dQcdeZtsqXfxITXMioxS4gddwqTPIX+31BiwkuXxzQJWkRDDwgPmzvv\nOU+E1iPjgjvCFUJXdtYLPz9biCBzHw6hDOty/zFsfFEsW1V7Xgcyis03eDZBEFn3\naQIDAQAB\n-----END PUBLIC KEY-----\n",
+  "algorithm": "RSA-PSS",
+  "signer_info": {
+    "organization": "AI Trust Demo",
+    "email": "demo@ai-trust.example",
+    "purpose": "demonstration"
+  },
+  "signed_at": "2025-10-26T22:40:07.858358+00:00"
+}
